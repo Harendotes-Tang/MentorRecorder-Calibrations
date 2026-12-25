@@ -11,6 +11,7 @@
 {"region":"CN","game_build":"2026.11.25.0000.0000","account":"id:95624141","code_sha256":"77dfc85f93785ed1369e831ad2299dbe4bb04b01f5df1dff328eaffdb98c7700","submitted_at":"2026-12-06T11:00:39Z","issue":38,"replaced":["4c277c26417ec5cecaa04f7c963d560f21919cd068a8285401168e9067e3eaa5"]},
 {"region":"CN","game_build":"2026.11.25.0000.0000","account":"id:240557429","code_sha256":"77dfc85f93785ed1369e831ad2299dbe4bb04b01f5df1dff328eaffdb98c7700","submitted_at":"2026-12-15T11:58:19Z","issue":40,"basis":"verified"},
 {"region":"CN","game_build":"2026.11.25.0000.0000","account":"id:62366575","code_sha256":"77dfc85f93785ed1369e831ad2299dbe4bb04b01f5df1dff328eaffdb98c7700","submitted_at":"2026-12-21T16:23:33Z","issue":44,"basis":"verified"},
+{"region":"CN","game_build":"2026.11.25.0000.0000","account":"id:319902693","code_sha256":"77dfc85f93785ed1369e831ad2299dbe4bb04b01f5df1dff328eaffdb98c7700","submitted_at":"2026-12-25T13:48:19Z","issue":45,"basis":"verified"},
 {"region":"CN","game_build":"9999.12.31.0000.0000","account":"id:95624141","code_sha256":"3564d7271fa081518674ac2fde5794c2d0929a8e894787226d53a491968da84c","submitted_at":"2026-09-16T03:12:38Z","issue":1},
 {"region":"GLOBAL","game_build":"2026.11.03.0000.0000","account":"id:95624141","code_sha256":"99683e7dda6768e553f039184c9d48ca1752db40e8a892fc850b424db17d3eca","submitted_at":"2026-11-24T01:16:15Z","issue":22}
 ]}
